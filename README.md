@@ -1,8 +1,3 @@
-<p align="center">
-  <img alt="NSIDC logo" src="https://nsidc.org/themes/custom/nsidc/logo.svg" width="150" />
-</p>
-
-
 # Converting JIRA Tickets to GitHub Issues
 
 This software will allow JIRA and Github user to convert JIRA tickets to Github issues while maintaing as many features as possible. Currently, the tool transfers the JIRA title, description, checklist, labels, and status.
