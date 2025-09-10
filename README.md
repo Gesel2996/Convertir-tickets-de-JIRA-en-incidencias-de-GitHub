@@ -72,9 +72,3 @@ Depending on the use case of the tool, these are the permissions needed for the 
 3. Path to where this repository is cloned
 4. Run `python GitHubAPI.py`
 5. Follow the prompts
-
-
-## Credit
-
-This content was developed by the National Snow and Ice Data Center with funding from
-multiple sources.
